@@ -1,0 +1,19 @@
+cc_library_headers {
+    name: "libarosal_headers",
+    export_include_dirs: ["ar_osal"],
+}
+
+cc_library_headers {
+    name: "libspf-headers",
+    export_include_dirs: ["spf"],
+}
+
+cc_library_headers {
+    name: "libar-gsl_headers",
+    export_include_dirs: ["gsl"],
+}
+
+cc_library_headers {
+    name: "libar-acdb_headers",
+    export_include_dirs: ["acdb"],
+}
